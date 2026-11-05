@@ -28,6 +28,8 @@ brew "coreutils"
 brew "cowsay"
 # Like neofetch, but much faster because written mostly in C
 brew "fastfetch"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
 # User-friendly command-line shell for UNIX-like operating systems
@@ -76,6 +78,8 @@ brew "nmap"
 brew "openai-whisper"
 # SSL/TLS VPN implementing OSI layer 2 or 3 secure network extension
 brew "openvpn"
+# AI agent toolkit
+brew "pi-coding-agent"
 # Pinentry for GPG on Mac
 brew "pinentry-mac"
 # PDF rendering library (based on the xpdf-3.0 code base)
@@ -84,6 +88,8 @@ brew "poppler"
 brew "proto"
 # Tools for and transforming and inspecting PDF files
 brew "qpdf"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
 # Static analysis and lint tool, for (ba)sh scripts
 brew "shellcheck"
 # Autoformat shell script source code
@@ -116,8 +122,6 @@ cask "claude"
 cask "claude-code"
 # Free app that makes your Internet safer
 cask "cloudflare-warp"
-# AI-powered translator
-cask "deepl"
 # Web browser
 cask "firefox@developer-edition"
 # Terminal emulator that uses platform-native UI and GPU acceleration
@@ -152,6 +156,8 @@ cask "switchhosts"
 cask "tailscale-app"
 # Remote access and connectivity software focused on security
 cask "teamviewer"
+# Messaging app with a focus on speed and security
+cask "telegram"
 # Virtual machines UI using QEMU
 cask "utm"
 # Open-source code editor

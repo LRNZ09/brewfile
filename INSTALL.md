@@ -44,6 +44,13 @@ brew bundle cleanup </dev/null   # installed, but in neither file
 brew bundle check --verbose      # in a file, but missing or outdated
 ```
 
+To add every formula and cask that `cleanup` lists in one go, without its `Would` and `Run` lines. They go to `Brewfile.local`, because nothing can tell a private entry from a public one, so move the public ones to the Brewfile afterwards. App Store apps are not covered:
+
+```sh
+brew bundle add --file=Brewfile.local $(brew bundle cleanup --formula </dev/null | grep -Ev '^(Would|Run) ')
+brew bundle add --cask --file=Brewfile.local $(brew bundle cleanup --cask </dev/null | grep -Ev '^(Would|Run) ')
+```
+
 ## Traps
 
 - Do not run `brew bundle dump --force` here. It rewrites the whole file from what is installed, which publishes every entry in `Brewfile.local` and drops the lines that read it.
@@ -51,4 +58,5 @@ brew bundle check --verbose      # in a file, but missing or outdated
 - A private entry from its own tap needs that `tap` line in `Brewfile.local` too, or the tap is still published.
 - `brew bundle cleanup` without `--force` only lists what it would remove when it is not run in a terminal. In a terminal it asks, and `y` uninstalls everything not in the Brewfile, App Store apps included, and resets the tap trust store. Run it as `brew bundle cleanup </dev/null`.
 - `brew bundle remove <name>` without a type also deletes unrelated lines that mention the name, such as `brew "yq" # like "jq"`. Pass `--formula` or `--cask`.
+- Adding everything `cleanup` lists depends on the wording of its output. If Homebrew changes it, extra lines reach `brew bundle add` as names, so check the diff before committing. With nothing to add, `add` fails for want of a name, which is harmless.
 - `brew bundle add --install <name>` installs what is already in the Brewfile, then adds the entry. It does not install `<name>`.

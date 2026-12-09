@@ -44,6 +44,8 @@ brew "ghostscript"
 brew "git"
 # Git credential helper that authenticates in browser using OAuth
 brew "git-credential-oauth"
+# Git extension for versioning large files
+brew "git-lfs"
 # Audit git repos for secrets
 brew "gitleaks"
 # GNU Privacy Guard (OpenPGP)

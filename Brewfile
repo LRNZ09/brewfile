@@ -48,6 +48,8 @@ brew "git"
 brew "git-credential-oauth"
 # Audit git repos for secrets
 brew "gitleaks"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
 # Popular GNU data compression program
 brew "gzip"
 # Smarter Dockerfile linter to validate best practices

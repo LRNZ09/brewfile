@@ -82,8 +82,6 @@ brew "mupdf-tools"
 brew "nmap"
 # General-purpose speech recognition model
 brew "openai-whisper"
-# SSL/TLS VPN implementing OSI layer 2 or 3 secure network extension
-brew "openvpn"
 # AI agent toolkit
 brew "pi-coding-agent"
 # Pinentry for GPG on Mac

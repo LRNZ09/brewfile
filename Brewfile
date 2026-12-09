@@ -6,6 +6,8 @@ tap "teamookla/speedtest"
 brew "age"
 # Plugin for encrypting files with age and PIV tokens such as YubiKeys
 brew "age-plugin-yubikey"
+# Markdown‑native Task Manager & Kanban visualizer for any Git repository
+brew "backlog-md"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Bash Automated Testing System
@@ -58,6 +60,8 @@ brew "hadolint"
 brew "htop"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
+# Update of iperf: measures TCP, UDP, and SCTP bandwidth
+brew "iperf3"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
 # Fast and powerful Git hooks manager for any type of projects
@@ -134,6 +138,8 @@ cask "google-chrome"
 cask "grandperspective"
 # Free and open-source media player
 cask "iina"
+# Discover, download, and run local LLMs
+cask "lm-studio"
 # Free and open-source RSS reader
 cask "netnewswire"
 # Knowledge base that works on top of a local folder of plain text Markdown files
@@ -142,6 +148,8 @@ cask "obsidian"
 cask "orbstack"
 # Utility to uninstall apps and remove leftover files from old/uninstalled apps
 cask "pearcleaner"
+# AI-powered answer engine with Personal Computer agent
+cask "perplexity"
 # HTTP debugging proxy
 cask "proxyman"
 # Control your tools with a few keystrokes

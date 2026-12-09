@@ -18,8 +18,6 @@ brew "bind"
 brew "biome"
 # Secure and free password manager for all of your devices
 brew "bitwarden-cli"
-# Tool for emulating mouse and keyboard events
-brew "cliclick"
 # Dependency manager for Cocoa projects
 brew "cocoapods"
 # Defines a standard way of committing rules and communicating it
@@ -36,8 +34,6 @@ brew "fd"
 brew "ffmpeg"
 # User-friendly command-line shell for UNIX-like operating systems
 brew "fish"
-# Library for manipulating fonts
-brew "fonttools"
 # Infamous electronic fortune-cookie generator
 brew "fortune"
 # GitHub command-line tool
@@ -54,8 +50,6 @@ brew "gitleaks"
 brew "gnupg"
 # Popular GNU data compression program
 brew "gzip"
-# Smarter Dockerfile linter to validate best practices
-brew "hadolint"
 # Improved top (interactive process viewer)
 brew "htop"
 # Tools and libraries to manipulate images in select formats
@@ -76,12 +70,8 @@ brew "mas"
 brew "micro"
 # Collection of tools that nobody wrote when UNIX was young
 brew "moreutils"
-# Lightweight PDF and XPS viewer
-brew "mupdf-tools"
 # Port scanning utility for large networks
 brew "nmap"
-# General-purpose speech recognition model
-brew "openai-whisper"
 # AI agent toolkit
 brew "pi-coding-agent"
 # Pinentry for GPG on Mac
@@ -100,8 +90,6 @@ brew "shellcheck"
 brew "shfmt"
 # Editor of encrypted files
 brew "sops"
-# User interface to the TELNET protocol
-brew "telnet"
 # Extraction utility for .zip compressed archives
 brew "unzip"
 # Executes a program periodically, showing output fullscreen
@@ -114,8 +102,6 @@ brew "wget"
 brew "teamookla/speedtest/speedtest", trusted: true
 # Stand alone ad blocker
 cask "adguard"
-# Tools for building Android applications
-cask "android-studio"
 # Display management tool
 cask "betterdisplay"
 # OpenAI's official ChatGPT desktop app
@@ -162,8 +148,6 @@ cask "spotify"
 cask "switchhosts"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
-# Remote access and connectivity software focused on security
-cask "teamviewer"
 # Messaging app with a focus on speed and security
 cask "telegram"
 # Virtual machines UI using QEMU
@@ -174,8 +158,6 @@ cask "visual-studio-code"
 cask "vorssaint"
 # Multiplayer code editor
 cask "zed"
-# Video communication and virtual meeting platform
-cask "zoom"
 mas "Baking Soda", id: 1601151613
 mas "CrystalFetch", id: 6454431289
 mas "Dato", id: 1470584107
@@ -185,7 +167,6 @@ mas "HP", id: 1474276998
 mas "Hush", id: 1544743900
 mas "iMovie", id: 408981434
 mas "JSON Peep", id: 1458969831
-mas "Keepa - Price Tracker", id: 1533805339
 mas "Keynote", id: 361285480
 mas "Numbers", id: 361304891
 mas "Pages", id: 361309726
